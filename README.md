@@ -1,16 +1,13 @@
-## Hi there 👋
+## GullyBruh — nice to meet you 👋
 
-<!--
-**GullyBruh/GullyBruh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Crafting smooth cross-platform mobile apps with Flutter & React Native. Based in Indonesia.
 
-Here are some ideas to get you started:
+- 💬 Ask me about Flutter
+- ⚡ Fun fact: I debug faster with music on
+- 🌱 Learning Dart
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=GullyBruh&hide_border=true&theme=gruvbox" alt="Commit streak" />
+
+<img width="99%" src="https://github-profile-trophy.vercel.app/?username=GullyBruh&theme=gruvbox&no-frame=true&no-bg=true&margin-w=6&column=7" alt="Trophies" />
+
+<img src="https://img.shields.io/badge/Dart-58a6ff?style=for-the-badge&logoColor=white" alt="Dart" /> <img src="https://img.shields.io/badge/React%20Native-58a6ff?style=for-the-badge&logoColor=white" alt="React Native" /> <img src="https://img.shields.io/badge/Flutter-58a6ff?style=for-the-badge&logoColor=white" alt="Flutter" /> <img src="https://img.shields.io/badge/TypeScript-58a6ff?style=for-the-badge&logoColor=white" alt="TypeScript" />
